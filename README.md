@@ -1,7 +1,7 @@
 # Hey there, your quiet wonder is welcome here!
 
 So glad you found my page! I'm Aisyah, a Data Science student from <img src="https://flagcdn.com/w20/id.png" width="20" alt="Indonesian flag"> **Indonesia**.
-<h4>Tools I've explored</h4>
+<h4>🛠️Tools I've explored</h4>
 <p>
   <img src="https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252" />
   <img src="https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
@@ -20,7 +20,7 @@ So glad you found my page! I'm Aisyah, a Data Science student from <img src="htt
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white" />
 </p>
 
-<h4>Code & Chomp</h4>
+<h4>👾Code & Chomp</h4>
 <br clear="both">
 
 <picture data-importer="pacman">
