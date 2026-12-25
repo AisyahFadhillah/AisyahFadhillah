@@ -20,7 +20,7 @@ So glad you found my page! I'm Aisyah, a Data Science student from <img src="htt
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white" />
 </p>
 
-<h4>Play Games With Me</h4>
+<h4>Code & Chomp</h4>
 <br clear="both">
 
 <picture data-importer="pacman">
